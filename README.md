@@ -8,4 +8,6 @@ a faster blogging experience.
 ## Quick links
 
 - [Jekyll theme's docs](https://github.com/cotes2020/jekyll-theme-chirpy/wiki).
+- [Jekyll compose](https://github.com/jekyll/jekyll-compose) - Command line
+  utilities.
 
