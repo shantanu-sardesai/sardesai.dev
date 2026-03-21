@@ -154,6 +154,20 @@ paginate: 10
 # The base URL of your site
 baseurl: ""
 
+# https://github.com/jekyll/jekyll-compose?tab=readme-ov-file#set-default-front-matter-for-drafts-and-posts
+jekyll_compose:
+  default_front_matter:
+    drafts:
+      description:
+      category:
+      tags:
+    posts:
+      description:
+      category:
+      tags:
+      published: false
+      # sitemap: false
+
 # ------------ The following options are not recommended to be modified ------------------
 
 kramdown:
