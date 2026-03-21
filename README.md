@@ -1,6 +1,6 @@
 # Blog + Portfolio
 
-[![Gem Version](https://img.shields.io/gem/v/jekyll-theme-chirpy)][gem]&nbsp;
+![Gem Version](https://img.shields.io/gem/v/jekyll-theme-chirpy)
 
 I use the [jekyll-theme-chirpy](https://github.com/cotes2020/chirpy-starter) for
 a faster blogging experience.
