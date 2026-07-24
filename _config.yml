@@ -16,7 +16,7 @@ timezone: Asia/Kolkata
 
 title: Shantanu # the main title
 
-tagline: Amateur compiler hacker. # it will display as the subtitle
+tagline: Compiler musings. # it will display as the subtitle
 
 description: >- # used by seo meta and the atom feed
   A blog about what I'm currently working on.
