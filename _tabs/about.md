@@ -12,7 +12,7 @@ order: 4
 low-code IDE, at [Mendix](https://www.mendix.com), a Siemens business, as a frontend engineer.
 - While in my free time, I actively contribute to open source. Currently I'm focusing most of my contribution efforts
 to:
-  - The [jank programming language](https://github.com/jank-lang/jank): A Clojure dialect on LLVM with C++ interop.
+  - The [ClojureNative programming language](https://github.com/clojurenative/clojurenative): A Clojure dialect on LLVM with C++ interop.
   - The [Clojure test suite](https://github.com/jank-lang/clojure-test-suite): Dialect-independent tests for `clojure.core`,
   and others, focused on characterizing how Clojure JVM behaves helping other dialects reach parity.
 
